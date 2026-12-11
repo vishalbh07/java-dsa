@@ -1,5 +1,5 @@
 public class Classical {
-    void main() {
+     public static void main() {
         System.out.println("HELLO WORLD!");
     }
 }
